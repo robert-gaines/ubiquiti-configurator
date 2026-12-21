@@ -1,0 +1,172 @@
+---
+a031ea1d-2408-40d6-b64e-e6a76dd0f4ca:
+  management: GATEWAY
+  id: a031ea1d-2408-40d6-b64e-e6a76dd0f4ca
+  name: v10-hypervisor
+  enabled: true
+  vlanId: 10
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.10.1
+    prefixLength: 28
+  default: false
+cca6bdba-40f5-4865-a0e6-375663b299fa:
+  management: GATEWAY
+  id: cca6bdba-40f5-4865-a0e6-375663b299fa
+  name: v70-wireless
+  enabled: true
+  vlanId: 70
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.70.1
+    prefixLength: 30
+  default: false
+a0a37e2d-61b4-41a1-810e-62b0bf298e02:
+  management: GATEWAY
+  id: a0a37e2d-61b4-41a1-810e-62b0bf298e02
+  name: v30-workstation
+  enabled: true
+  vlanId: 30
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.30.1
+    prefixLength: 28
+  default: false
+25483247-45d5-4414-a977-2d671e56448f:
+  management: GATEWAY
+  id: 25483247-45d5-4414-a977-2d671e56448f
+  name: v50-iot
+  enabled: true
+  vlanId: 50
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.50.1
+    prefixLength: 28
+  default: false
+658d282b-ab90-47c2-bb3a-faa722db9ba2:
+  management: GATEWAY
+  id: 658d282b-ab90-47c2-bb3a-faa722db9ba2
+  name: v20-server
+  enabled: true
+  vlanId: 20
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.20.1
+    prefixLength: 26
+  default: false
+31a0f17b-8ce0-4faa-96d5-8c67a9746852:
+  management: GATEWAY
+  id: 31a0f17b-8ce0-4faa-96d5-8c67a9746852
+  name: v40-storage
+  enabled: true
+  vlanId: 40
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.40.1
+    prefixLength: 30
+  default: false
+7cbad37f-cf2e-41fd-81db-ac0ac1d584dd:
+  management: GATEWAY
+  id: 7cbad37f-cf2e-41fd-81db-ac0ac1d584dd
+  name: v100-devmgt
+  enabled: true
+  vlanId: 100
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.100.1
+    prefixLength: 28
+  default: false
+9dc47492-5c17-4dc0-a1b5-e93e3c9b426e:
+  management: GATEWAY
+  id: 9dc47492-5c17-4dc0-a1b5-e93e3c9b426e
+  name: Default
+  enabled: true
+  vlanId: 1
+  metadata:
+    origin: SYSTEM_DEFINED
+    configurable: true
+  isolationEnabled: false
+  cellularBackupEnabled: true
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: true
+    hostIpAddress: 192.168.1.1
+    prefixLength: 24
+    dhcpConfiguration:
+      mode: SERVER
+      ipAddressRange:
+        start: 192.168.1.6
+        stop: 192.168.1.254
+      leaseTimeSeconds: 86400
+      domainName: localdomain
+      pingConflictDetectionEnabled: true
+  default: true
+01d041c8-f5fb-4197-a379-95139dd4a0e4:
+  management: GATEWAY
+  id: 01d041c8-f5fb-4197-a379-95139dd4a0e4
+  name: v60-oobmgt
+  enabled: true
+  vlanId: 60
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.60.1
+    prefixLength: 28
+  default: false
