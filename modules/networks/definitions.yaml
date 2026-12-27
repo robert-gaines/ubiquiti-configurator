@@ -70,6 +70,14 @@ a0a37e2d-61b4-41a1-810e-62b0bf298e02:
     autoScaleEnabled: false
     hostIpAddress: 10.128.50.1
     prefixLength: 28
+    dhcpConfiguration:
+      mode: SERVER
+      ipAddressRange:
+        start: 10.128.50.2
+        stop: 10.128.50.14
+      leaseTimeSeconds: 86400
+      domainName: ''
+      pingConflictDetectionEnabled: true
   default: false
 658d282b-ab90-47c2-bb3a-faa722db9ba2:
   management: GATEWAY
@@ -89,6 +97,24 @@ a0a37e2d-61b4-41a1-810e-62b0bf298e02:
     hostIpAddress: 10.128.20.1
     prefixLength: 26
   default: false
+4fda345a-0bcc-4bb8-b288-8ee3a36ea5e1:
+  management: GATEWAY
+  id: 4fda345a-0bcc-4bb8-b288-8ee3a36ea5e1
+  name: v80-cluster
+  enabled: true
+  vlanId: 80
+  metadata:
+    origin: USER_DEFINED
+  isolationEnabled: true
+  cellularBackupEnabled: false
+  zoneId: 5641ef27-8dfe-4803-97b7-e30bc48c9d15
+  internetAccessEnabled: true
+  mdnsForwardingEnabled: true
+  ipv4Configuration:
+    autoScaleEnabled: false
+    hostIpAddress: 10.128.80.1
+    prefixLength: 28
+  default: false
 31a0f17b-8ce0-4faa-96d5-8c67a9746852:
   management: GATEWAY
   id: 31a0f17b-8ce0-4faa-96d5-8c67a9746852
@@ -106,6 +132,14 @@ a0a37e2d-61b4-41a1-810e-62b0bf298e02:
     autoScaleEnabled: false
     hostIpAddress: 10.128.40.1
     prefixLength: 30
+    dhcpConfiguration:
+      mode: SERVER
+      ipAddressRange:
+        start: 10.128.40.2
+        stop: 10.128.40.2
+      leaseTimeSeconds: 86400
+      domainName: ''
+      pingConflictDetectionEnabled: true
   default: false
 7cbad37f-cf2e-41fd-81db-ac0ac1d584dd:
   management: GATEWAY
